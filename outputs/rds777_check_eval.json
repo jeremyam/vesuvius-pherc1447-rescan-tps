@@ -1,0 +1,41 @@
+{
+  "source": "https://huggingface.co/RDS777/pherc1447-two-scans (check_results.json, 100 points)",
+  "units": "old-scan (8.640 um) level-0 voxels; median / p95 / max",
+  "rds777_reported_three_way": {
+    "NicholasWierenga/vesuvius-remount-1447": [
+      0.403,
+      1.474,
+      1.926
+    ],
+    "ckchmod/pherc1447-rescan": [
+      0.972,
+      2.227,
+      2.676
+    ],
+    "RDS777/pherc1447-two-scans": [
+      1.067,
+      2.176,
+      2.702
+    ]
+  },
+  "rds777_recomputed_here": {
+    "n": 100,
+    "median": 1.067,
+    "p95": 2.176,
+    "max": 2.702
+  },
+  "ours_inverse_old_to_new": {
+    "n": 100,
+    "median": 1.407,
+    "p95": 2.746,
+    "max": 3.601
+  },
+  "check_point_old_z_range": [
+    1680.0,
+    22416.0
+  ],
+  "nearest_our_landmark_voxels": {
+    "min": 109.5,
+    "median": 1013.0
+  }
+}

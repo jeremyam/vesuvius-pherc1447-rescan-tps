@@ -1,0 +1,46 @@
+{
+  "note": "Secondary cross-evaluation on the baseline 39-point coordinate set (21 train / 18 held-out). Diagnosing the 5.13-6.47 vox tail on these 18 points informed the tissue-guided sampling redesign, so treat this as a regression/comparison check rather than an uninfluenced test set.",
+  "reference_file": "reference/baseline_points_39.json",
+  "transform_file": "outputs/transforms/PHerc1447/20261223111419-to-20250521151220-r1/fit/transform.json",
+  "grid_separation_fixed_vox": {
+    "orig_18_to_rev_86_min": 384.3253829764566,
+    "orig_18_to_rev_86_median": 935.0420664590805,
+    "orig_39_to_rev_86_min": 300.8521231435803,
+    "orig_39_to_rev_86_median": 944.4373986665289
+  },
+  "baseline_affine_21train_on_18": {
+    "n": 18,
+    "median": 5.59558716544042,
+    "p95": 19.91779840633323,
+    "max": 23.703728611834876,
+    "rms": 8.815788992600686
+  },
+  "baseline_tps_21train_on_18": {
+    "n": 18,
+    "median": 0.9892605906067629,
+    "p95": 5.332443722178725,
+    "max": 6.47203776565098,
+    "rms": 2.381964767841483
+  },
+  "revised_tps_44train_on_18": {
+    "n": 18,
+    "median": 0.7692820515546788,
+    "p95": 1.7073379999720737,
+    "max": 1.9647446598054985,
+    "rms": 0.9958522813086174
+  },
+  "revised_tps_86all_on_18": {
+    "n": 18,
+    "median": 0.7094765027705163,
+    "p95": 1.5443587623849988,
+    "max": 2.069370348527587,
+    "rms": 0.9361885366115797
+  },
+  "revised_tps_86all_on_39": {
+    "n": 39,
+    "median": 0.7387393719488157,
+    "p95": 1.7234116626972271,
+    "max": 2.6277999553110427,
+    "rms": 1.024561434044378
+  }
+}

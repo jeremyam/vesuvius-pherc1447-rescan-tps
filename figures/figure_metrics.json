@@ -1,0 +1,17 @@
+{
+  "crop": {
+    "y": 4171,
+    "z0": 11868,
+    "z1": 12428,
+    "x0": 3811,
+    "x1": 4531
+  },
+  "grad_corr_before": 0.02778424552241955,
+  "grad_corr_affine": 0.06323382120551511,
+  "grad_corr_tps": 0.5641986248767978,
+  "figures": [
+    "figures/PHerc1447_20261223111419_checkerboard_comparison.png",
+    "figures/PHerc1447_20261223111419_tps_triptych.png",
+    "figures/PHerc1447_20261223111419_error_by_height.png"
+  ]
+}
